@@ -18,41 +18,41 @@ console.log("Sum of odd numbers = " + Sum);
 //factorial
 let num = 5;
 let fact = 1;
-let i = 1;
-while (i <= num) {
-  fact *= i;
-  i++;
+let j = 1;
+while (j <= num) {
+  fact *= j;
+  j++;
 }
 console.log(`Factorial of 5 = `+ fact);
 
 // //prime 
-let num = 2; 
+let num1 = 2; 
 
-while (num <= 100) {
+while (num1 <= 100) {
   let isPrime = true; // assume number is prime
-  let i = 2;
-  while (i < num) {
-    if (num % i === 0) {
+  let k = 2;
+  while (k < num1) {
+    if (num1 % k === 0) {
       isPrime = false; 
       break;
     }
-    i++;
+    k++;
   }
   if (isPrime) {
     console.log(num); 
   }
-  num++; 
+  num1++; 
 }
 
 // //Display Fibonacci series up to n terms using a while loop.
-let n = 10; 
+let n1 = 10; 
 let a = 0, b = 1; 
-let i = 1;
+let l = 1;
 
-while (i <= n) {
+while (l <= n1) {
   console.log(a);  // print current term
   let next = a + b; // calculate next term
   a = b;            
   b = next;
-  i++;
+  l++;
 }

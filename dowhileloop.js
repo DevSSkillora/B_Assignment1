@@ -18,7 +18,7 @@ do {
 let n = Number(prompt("Enter a number : "));
 let j = 1;
 do {
-  console.log("n x "+ j " = "+ n * j);
+  console.log("n x "+ j +" = "+ n * j);
   j++;
 } while (j <= 10);
 
